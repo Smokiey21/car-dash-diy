@@ -7,14 +7,19 @@ This repository holds the **build guide** (two short videos with captions only, 
 list) and the **firmware** for the shift knob, the gauges and the head-up display. The head unit app and the printable
 files are **not here yet**; they are being prepared and will be added to this same repository.
 
-[![The shift knob, gauges and head-up display](docs/images/showcase-poster.png)](video/showcase.mp4)
+[![One swipe on the knob changes all three gauges](docs/images/showcase-preview.gif)](https://smokiey21.github.io/car-dash-diy/)
+
+**▶ Watch both videos in your browser: https://smokiey21.github.io/car-dash-diy/**
 
 ## Watch
 
 | Video | Length | What it shows |
 |---|---|---|
-| [Showcase](video/showcase.mp4) | 1 min 16 s | What each part is and does, and how they connect |
-| [Build it yourself](video/build-along.mp4) | 2 min 10 s | Parts, printing, flashing, assembly, power, set-up. Pause on any card. |
+| [Showcase](https://smokiey21.github.io/car-dash-diy/) | 1 min 16 s | What each part is and does, and how they connect |
+| [Build it yourself](https://smokiey21.github.io/car-dash-diy/) | 2 min 10 s | Parts, printing, flashing, assembly, power, set-up. Pause on any card. |
+
+GitHub does not play video files inside a repository, so the links open a small page where they play. The files
+themselves are in [`video/`](video/).
 
 Every screen in the videos is real: drawn frame by frame by the firmware's own code, and placed in pictures of the
 real printed housings rendered from their CAD models. They are renders, not photos.
