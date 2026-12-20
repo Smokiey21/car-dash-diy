@@ -1,0 +1,11 @@
+# Knob flash map: two knob slots so Car Home can update it over Bluetooth, one game slot, game data.
+# + style = per-knob custom-order look (tools/make-knob.py). In the old gap, nothing moved.
+# Name,  Type, SubType, Offset,   Size
+nvs,      data, nvs,     0x9000,   0x5000
+otadata,  data, ota,     0xe000,   0x2000
+knob_a,   app,  ota_0,   0x10000,  0x200000
+knob_b,   app,  ota_1,   0x210000, 0x200000
+game,     app,  ota_2,   0x410000, 0x100000
+wad,      data, 0x40,    0x510000, 0x440000
+style,    data, 0x41,    0x950000, 0x100000
+coredump, data, coredump,0xFF0000, 0x10000

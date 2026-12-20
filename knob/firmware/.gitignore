@@ -1,0 +1,4 @@
+.pio/
+release/
+tools/preview/build/
+tools/preview/out*/
